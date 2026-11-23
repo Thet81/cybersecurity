@@ -12,7 +12,7 @@ loop:
  cmp al,0x0
  je done
  inc rsi
- and rcx,0xDF
+ inc  rcx
  jmp loop
 
 done:
