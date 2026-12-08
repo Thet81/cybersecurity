@@ -12,6 +12,7 @@
 .global _start
 
 _start:
+;# load one byte from the memory address that bVar1 holds to the al register (lowest 8 bits of rax)
  mov al,byte ptr[bVar1]
  add al,byte ptr[bVar2]
  mov byte ptr [bResult],al
